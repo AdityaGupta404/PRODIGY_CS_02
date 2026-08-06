@@ -15,6 +15,16 @@ A modern desktop application that demonstrates **image encryption and decryption
 
 ---
 
+# 🎥 Project Demo
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Project Demo" width="900">
+</p>
+
+> **Live demonstration of the Pixel Manipulation Image Encryption Tool showing image selection, encryption, and decryption using a secret key.**
+
+---
+
 # 📖 About the Project
 
 This project was developed as **Task 02** during the **Prodigy InfoTech Cyber Security Internship**.
@@ -27,15 +37,6 @@ This project demonstrates the fundamentals of image processing, GUI development,
 
 ---
 
-# 🎥 Project Demo
-
-<p align="center">
-  <img src="assets/demo.gif" alt="Project Demo" width="900">
-</p>
-
-> **Live demonstration of the Pixel Manipulation Image Encryption Tool showing image selection, encryption, and decryption using a secret key.**
-
----
 
 # ✨ Features
 
