@@ -1,1 +1,0 @@
-def xor_process():

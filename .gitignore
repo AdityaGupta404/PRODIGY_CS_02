@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Temporary Files
+tempCodeRunnerFile.py
+
+# Images Generated
+encrypted/
+decrypted/
+
+# Logs
+*.log
