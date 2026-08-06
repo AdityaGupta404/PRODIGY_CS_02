@@ -1,25 +1,59 @@
+# -----------------------------
 # Python
+# -----------------------------
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
+*.so
 
-# Virtual Environment
+# -----------------------------
+# Virtual Environments
+# -----------------------------
 venv/
 env/
 .venv/
 
+# -----------------------------
 # VS Code
+# -----------------------------
 .vscode/
 
+# -----------------------------
 # macOS
+# -----------------------------
 .DS_Store
 
+# -----------------------------
 # Temporary Files
+# -----------------------------
 tempCodeRunnerFile.py
-
-# Images Generated
-encrypted/
-decrypted/
-
-# Logs
 *.log
+
+# -----------------------------
+# IDE Files
+# -----------------------------
+.idea/
+*.swp
+
+# -----------------------------
+# Python Build Files
+# -----------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# Cache
+# -----------------------------
+.pytest_cache/
+.mypy_cache/
+
+# -----------------------------
+# Generated Images (Optional)
+# Uncomment if you don't want
+# encrypted/decrypted images
+# inside GitHub
+# -----------------------------
+# encrypted/
+# decrypted/
