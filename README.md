@@ -18,7 +18,7 @@ A modern desktop application that demonstrates **image encryption and decryption
 # 🎥 Project Demo
 
 <p align="center">
-  <img src="assets/demo.gif" alt="Project Demo" width="900">
+  <img src="assets/demo_v2.gif" alt="Project Demo" width="900">
 </p>
 
 > **Live demonstration of the Pixel Manipulation Image Encryption Tool showing image selection, encryption, and decryption using a secret key.**
